@@ -36,8 +36,8 @@ Same idea — the **Ignore Asteroids** setting ensures asteroid health stays at 
 Resource drain uses the quality API, so it applies to all mining drills, including drills added by other mods. At level 5, normal drills use one sixth of their base resource drain: about 16.67% for standard drills and 8.33% for big mining drills. Resource drain and beacon power usage stop improving at level 5. Other bonuses continue scaling through level 10; wagon capacity interpolates between epic and legendary and continues at the same rate above legendary. Actual uncommon, rare, epic, and legendary qualities keep their own bonuses instead of stacking the normal-quality drain reduction.
 
 ## Contact
-For bug reports and suggestions, please open a work item on my personal git server.
-https://git.pyrosfun.com/pyrosfun/legendarynormal
+For bug reports and suggestions, please open a work item on my GitHub.  
+[https://github.com/PyrosFun/IssueTracker](https://github.com/PyrosFun/IssueTracker)
 
 Discord at:
 [dsc.PyrosFun.com](https://dsc.PyrosFun.com)
